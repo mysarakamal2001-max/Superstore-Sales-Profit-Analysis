@@ -137,6 +137,25 @@ Superstore-Sales-Profit-Analysis/
 - Distinct order/customer counts and percentage measures are non-additive.
 - The reporting cutoff must be explicitly applied and stated because the source contains future-dated records relative to the project reporting date.
 
+- ## Excel Analysis
+
+The project was extended with Microsoft Excel to provide additional business analysis and an interactive executive dashboard.
+
+### Key Activities
+- Analyzed sales and profit performance across regions, categories, and subcategories.
+- Used Excel formulas including IF, SUMIFS, COUNTIFS, and XLOOKUP.
+- Created PivotTables to summarize business performance.
+- Calculated Profit Margins at regional, category, and subcategory levels.
+- Built interactive slicers for Region and Category.
+- Created an Executive Dashboard featuring four KPIs and three charts.
+
+### Deliverables
+- **Excel Workbook:** Complete workbook containing the analysis, PivotTables, slicers, charts, and dashboard.
+- **Executive Dashboard:** PDF presentation of the Excel dashboard.
+
+### Business Value
+The Excel analysis provides an interactive way to explore sales and profitability, identify loss-making subcategories, and compare performance across different business dimensions.
+
 ---
 
 ## Author
